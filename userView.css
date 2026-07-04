@@ -1,0 +1,128 @@
+html,
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+}
+
+.d-flex {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+h1 {
+    padding-top: 0px;
+    margin-top: 0px;
+}
+
+.btn {
+    border: 1px solid gray;
+    background-color: transparent;
+    padding: 8px;
+    color: black;
+    border-radius: 8px;
+    margin-top: 24px;
+    width: 50%;
+}
+
+.btn:hover {
+    background-color: blue;
+    color: white;
+    border-color: blue;
+}
+
+.search-suggestion-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+
+}
+
+.search-box {
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+
+.select-div {
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+input,
+li,
+ul {
+    box-sizing: border-box;
+    padding: 8px;
+
+}
+
+.search-input {
+    width: 50%;
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: gray;
+}
+
+.search-input:focus {
+    outline: none;
+}
+
+.suggestions {
+    border: none;
+    border-radius: 0px;
+    padding: 0px;
+    width: 50%;
+    list-style: none;
+    margin: 0px;
+    max-height: 200px;
+    overflow-y: scroll;
+}
+
+.suggestions li {
+    background-color: whitesmoke;
+    border: 1px solid black;
+    border-radius: 0px;
+    border-top: 0px;
+    border-right: 0px;
+
+}
+
+.suggestion-border-alternate {
+    border-top-right-radius: 0px;
+    border-top-left-radius: 0px;
+}
+
+.remove-input-border {
+    border-bottom: 0px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.suggestions-hidden {
+    visibility: hidden;
+}
+
+.d-none {
+    display: none;
+}
