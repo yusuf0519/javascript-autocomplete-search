@@ -4,6 +4,7 @@ body {
     width: 100%;
     margin: 0px;
     padding: 0px;
+    background-color: black;
 }
 
 .d-flex {
@@ -74,7 +75,7 @@ li,
 ul {
     box-sizing: border-box;
     padding: 8px;
-
+    cursor: pointer;
 }
 
 .search-input {
@@ -97,6 +98,9 @@ ul {
     margin: 0px;
     max-height: 200px;
     overflow-y: scroll;
+    scrollbar-width: thin;
+    /* Options: auto | thin | none */
+    scrollbar-color: gray transparent;
 }
 
 .suggestions li {
@@ -125,4 +129,25 @@ ul {
 
 .d-none {
     display: none;
+}
+
+.input-div h1 {
+    font-family: "Google Sans", sans-serif;
+    font-weight: 800;
+    color: white;
+    font-size: 48px;
+}
+
+html::-webkit-scrollbar {
+    width: 30px;
+}
+
+html::-webkit-scrollbar-track {
+    background: black;
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+html::-webkit-scrollbar-thumb {
+    background: red;
+    border: 3px solid blue;
 }
