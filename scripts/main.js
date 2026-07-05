@@ -1,33 +1,29 @@
-import { debounce, executeDebounce, openOrCloseSuggestionBox, hideList, isSuggestionBoxOpen, suggestionSelected, doSuggestionsExist, alterClasses } from "./searchLogic.js"
-
-
-const searchInput = document.getElementById('search-input')
-
+import { debounce, executeDebounce, openOrCloseSuggestionBox, hideList, isSuggestionBoxOpen, suggestionSelected, doSuggestionsExist, alterClasses } from "./searchLogic.js";
+const searchInput = document.getElementById('search-input');
+const suggestionList = document.getElementById('suggestions-list');
 document.addEventListener('click', function (event) {
-    const suggestionList = document.getElementById('suggestions-list')
-    if (!searchInput.contains(event.target) && !suggestionList.contains(event.target)) {
-        hideList()
+    const targetNode = event.target;
+    if (!searchInput.contains(targetNode) && !suggestionList.contains(targetNode)) {
+        hideList();
     }
-})
-
+});
 searchInput.addEventListener('keyup', async function () {
-    const input = document.getElementById('search-input')
-    let userInput = input?.value?.trim()
+    const input = document.getElementById('search-input');
+    let userInput = input?.value?.trim();
     if (userInput) {
-        processDebounce(userInput)
-    } else {
-        isSuggestionBoxOpen && hideList()
+        processDebounce(userInput);
     }
-})
-
+    else {
+        isSuggestionBoxOpen && hideList();
+    }
+});
 searchInput.addEventListener('focus', function () {
-    doSuggestionsExist && alterClasses()
-})
-
+    doSuggestionsExist && alterClasses();
+});
 const processDebounce = debounce((inputsVal) => {
-    executeDebounce(inputsVal)
-}, 500)
-
-document.getElementById('suggestions-list').addEventListener('click', function (event) {
-    suggestionSelected(event)
-})
+    executeDebounce(inputsVal);
+}, 500);
+suggestionList.addEventListener('click', function (event) {
+    suggestionSelected(event);
+});
+//# sourceMappingURL=main.js.map
